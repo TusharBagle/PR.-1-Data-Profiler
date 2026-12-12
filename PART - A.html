@@ -1,0 +1,952 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part A - Fundamentals</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            margin: 35px;
+            background-color: #f4f6f9;
+            color: #222;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #17365d;
+            border-bottom: 3px solid #17365d;
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            color: #174a7e;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 8px;
+            margin-top: 35px;
+        }
+
+        h3 {
+            color: #2874a6;
+            margin-top: 25px;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #17365d;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f6fa;
+        }
+
+        pre {
+            background: #20252b;
+            color: #e6edf3;
+            padding: 16px;
+            border-radius: 7px;
+            overflow-x: auto;
+            font-size: 14px;
+        }
+
+        code {
+            font-family: Consolas, monospace;
+        }
+
+        .formula {
+            background: #eef5fc;
+            padding: 15px;
+            text-align: center;
+            border-left: 4px solid #2874a6;
+            margin: 15px 0;
+            font-size: 18px;
+        }
+
+        .output {
+            background: #edf7ed;
+            padding: 12px;
+            border-left: 4px solid #399447;
+            margin: 10px 0;
+        }
+
+        .note {
+            background: #fff8e6;
+            padding: 12px;
+            border-left: 4px solid #e6a23c;
+        }
+
+        .conclusion {
+            background: #eef5fc;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                margin: 10px;
+            }
+
+            .container {
+                box-shadow: none;
+                padding: 15px;
+            }
+
+            pre {
+                white-space: pre-wrap;
+                overflow-wrap: anywhere;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>PART A: FUNDAMENTALS</h1>
+
+<!-- QUESTION 1 -->
+
+<h2>Q1. What is Data Analysis?</h2>
+
+<h3>Definition</h3>
+
+<p>
+Data Analysis is the systematic process of collecting, cleaning,
+transforming, organizing, and examining raw data to discover meaningful
+patterns, identify trends, extract useful insights, and support
+data-driven decision-making.
+</p>
+
+<p>
+In simple words, Data Analysis converts raw data into meaningful
+information that helps businesses solve problems and make better decisions.
+</p>
+
+<h3>Example: Customer Purchase Analysis</h3>
+
+<table>
+    <tr>
+        <th>Customer</th>
+        <th>Age</th>
+        <th>Income</th>
+        <th>Purchases</th>
+    </tr>
+    <tr>
+        <td>A</td>
+        <td>22</td>
+        <td>25000</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>B</td>
+        <td>30</td>
+        <td>40000</td>
+        <td>12</td>
+    </tr>
+    <tr>
+        <td>C</td>
+        <td>45</td>
+        <td>60000</td>
+        <td>20</td>
+    </tr>
+    <tr>
+        <td>D</td>
+        <td>28</td>
+        <td>35000</td>
+        <td>8</td>
+    </tr>
+</table>
+
+<p>By analyzing this data, a company can:</p>
+
+<ul>
+    <li>Identify customers who purchase frequently.</li>
+    <li>Understand the relationship between income and purchases.</li>
+    <li>Identify customer purchasing patterns.</li>
+    <li>Predict future customer behaviour.</li>
+    <li>Improve business strategies and profitability.</li>
+</ul>
+
+<h3>Steps Involved in Data Analysis</h3>
+
+<ol>
+    <li><b>Data Collection:</b> Gathering data from different sources.</li>
+    <li><b>Data Cleaning:</b> Handling missing values, duplicates and incorrect data.</li>
+    <li><b>Data Transformation:</b> Converting data into a suitable format.</li>
+    <li><b>Data Exploration:</b> Understanding patterns and distributions.</li>
+    <li><b>Data Analysis:</b> Applying statistical and mathematical techniques.</li>
+    <li><b>Data Visualization:</b> Representing insights through charts and graphs.</li>
+    <li><b>Interpretation:</b> Drawing meaningful conclusions.</li>
+    <li><b>Decision Making:</b> Using insights to solve business problems.</li>
+</ol>
+
+<div class="conclusion">
+    <b>Conclusion:</b>
+    Data Analysis helps organizations transform raw data into actionable
+    insights, reduce uncertainty, identify opportunities, and make
+    informed decisions.
+</div>
+
+
+<!-- QUESTION 2 -->
+
+<h2>Q2. Describe how to plan a Data Science Project, listing all steps.</h2>
+
+<h3>Definition</h3>
+
+<p>
+A Data Science Project is a systematic process of solving real-world
+problems using data collection, statistical analysis, programming,
+machine learning, and visualization techniques.
+</p>
+
+<h3>Data Science Project Lifecycle</h3>
+
+<ol>
+    <li><b>Problem Definition:</b> Identify the business problem and define project objectives.</li>
+
+    <li><b>Data Collection:</b> Collect data from CSV, Excel, JSON, SQL databases and APIs.</li>
+
+    <li><b>Data Understanding:</b> Examine rows, columns, data types, statistical summaries and distributions.</li>
+
+    <li><b>Data Cleaning:</b> Handle missing values, duplicates, outliers and inconsistent data.</li>
+
+    <li><b>Exploratory Data Analysis (EDA):</b> Perform univariate, bivariate and multivariate analysis.</li>
+
+    <li><b>Feature Engineering:</b> Create, select, encode and transform useful features.</li>
+
+    <li><b>Model Building:</b> Select suitable machine learning algorithms and train the model.</li>
+
+    <li><b>Model Evaluation:</b> Evaluate performance using appropriate metrics.</li>
+
+    <li><b>Model Deployment:</b> Deploy the trained model into a real-world application.</li>
+
+    <li><b>Monitoring and Maintenance:</b> Monitor model performance and update it when required.</li>
+</ol>
+
+<h3>Detailed Explanation</h3>
+
+<table>
+    <tr>
+        <th>Step</th>
+        <th>Explanation</th>
+        <th>Example</th>
+    </tr>
+    <tr>
+        <td>Problem Definition</td>
+        <td>Understand what needs to be solved.</td>
+        <td>Predict customer churn.</td>
+    </tr>
+    <tr>
+        <td>Data Collection</td>
+        <td>Gather relevant information.</td>
+        <td>Customer purchase history.</td>
+    </tr>
+    <tr>
+        <td>Data Understanding</td>
+        <td>Understand dataset structure.</td>
+        <td>df.info(), df.describe()</td>
+    </tr>
+    <tr>
+        <td>Data Cleaning</td>
+        <td>Improve data quality.</td>
+        <td>Handle missing income values.</td>
+    </tr>
+    <tr>
+        <td>EDA</td>
+        <td>Discover patterns and relationships.</td>
+        <td>Income vs Purchases.</td>
+    </tr>
+    <tr>
+        <td>Feature Engineering</td>
+        <td>Prepare useful input variables.</td>
+        <td>Calculate average monthly purchases.</td>
+    </tr>
+    <tr>
+        <td>Model Building</td>
+        <td>Train an ML algorithm.</td>
+        <td>Logistic Regression.</td>
+    </tr>
+    <tr>
+        <td>Model Evaluation</td>
+        <td>Measure model performance.</td>
+        <td>Accuracy, Precision, Recall, F1-score.</td>
+    </tr>
+    <tr>
+        <td>Deployment</td>
+        <td>Make predictions available to users.</td>
+        <td>Deploy using Flask or FastAPI.</td>
+    </tr>
+    <tr>
+        <td>Monitoring</td>
+        <td>Track model performance over time.</td>
+        <td>Monitor prediction accuracy.</td>
+    </tr>
+</table>
+
+<div class="conclusion">
+    <b>Conclusion:</b>
+    Proper project planning ensures that data is collected, processed,
+    analyzed, and converted into a reliable solution to solve real-world
+    business problems.
+</div>
+
+
+<!-- QUESTION 3 -->
+
+<h2>Q3. Frame a Machine Learning problem statement: Predict whether a customer will churn based on purchase behavior.</h2>
+
+<h3>Problem Statement: Customer Churn Prediction</h3>
+
+<p>
+A company wants to identify customers who are likely to stop purchasing
+its products or services. Losing customers can reduce revenue and
+profitability.
+</p>
+
+<p>
+Therefore, the company wants to develop a Machine Learning model that
+predicts whether a customer will churn based on their purchasing behaviour.
+</p>
+
+<h3>Objective</h3>
+
+<p>
+To build a supervised Machine Learning classification model that
+analyzes customer purchase patterns and predicts whether the customer
+will stay or leave the company.
+</p>
+
+<h3>1. Input Features (Independent Variables - X)</h3>
+
+<table>
+    <tr>
+        <th>Feature</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>Purchase_Frequency</td>
+        <td>Number of purchases made by a customer.</td>
+    </tr>
+    <tr>
+        <td>Total_Purchase</td>
+        <td>Total amount spent by the customer.</td>
+    </tr>
+    <tr>
+        <td>Average_Order_Value</td>
+        <td>Average amount spent per order.</td>
+    </tr>
+    <tr>
+        <td>Days_Since_Last_Purchase</td>
+        <td>Number of days since the last purchase.</td>
+    </tr>
+    <tr>
+        <td>Purchase_Recency</td>
+        <td>How recently the customer purchased.</td>
+    </tr>
+    <tr>
+        <td>Customer_Tenure</td>
+        <td>Duration of the customer's relationship with the company.</td>
+    </tr>
+</table>
+
+<h3>2. Target Variable (Dependent Variable - y)</h3>
+
+<table>
+    <tr>
+        <th>Churn Value</th>
+        <th>Meaning</th>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>Customer stays with the company.</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Customer leaves the company.</td>
+    </tr>
+</table>
+
+<h3>3. Type of Machine Learning</h3>
+
+<p><b>Supervised Learning - Binary Classification</b></p>
+
+<ul>
+    <li><b>Supervised Learning:</b> The model learns from historical customer data with known churn labels.</li>
+    <li><b>Binary Classification:</b> The model predicts one of two possible outcomes: 0 or 1.</li>
+</ul>
+
+<h3>4. Mathematical Representation</h3>
+
+<p>Let the input features be:</p>
+
+<div class="formula">
+    X = [x1, x2, x3, x4, x5]
+</div>
+
+<ul>
+    <li>x1 = Purchase Frequency</li>
+    <li>x2 = Total Purchase</li>
+    <li>x3 = Average Order Value</li>
+    <li>x4 = Days Since Last Purchase</li>
+    <li>x5 = Customer Tenure</li>
+</ul>
+
+<p>Target variable:</p>
+
+<div class="formula">
+    y ∈ {0, 1}
+</div>
+
+<p>The machine learning model learns:</p>
+
+<div class="formula">
+    f(X) = P(y = 1 | X)
+</div>
+
+<p>
+This represents the probability that a customer will churn based on
+their purchasing behaviour.
+</p>
+
+<h3>5. Example Prediction</h3>
+
+<p>Suppose the trained model predicts:</p>
+
+<div class="formula">
+    P(Churn = 1) = 0.85
+</div>
+
+<p>Using a classification threshold of 0.5:</p>
+
+<div class="formula">
+    If P(Churn = 1) >= 0.5, Predict 1<br>
+    If P(Churn = 1) < 0.5, Predict 0
+</div>
+
+<p>
+Therefore, the customer is classified as likely to churn.
+</p>
+
+<h3>6. Suitable Machine Learning Algorithms</h3>
+
+<ol>
+    <li>Logistic Regression</li>
+    <li>Decision Tree Classifier</li>
+    <li>Random Forest Classifier</li>
+    <li>XGBoost Classifier</li>
+    <li>CatBoost Classifier</li>
+</ol>
+
+<h3>7. Model Evaluation Metrics</h3>
+
+<ul>
+    <li>Accuracy</li>
+    <li>Precision</li>
+    <li>Recall</li>
+    <li>F1-Score</li>
+    <li>Confusion Matrix</li>
+    <li>ROC-AUC Score</li>
+</ul>
+
+<div class="conclusion">
+    <b>Conclusion:</b>
+    Customer Churn Prediction helps businesses identify customers who
+    are likely to leave, understand purchasing behaviour, develop
+    customer retention strategies, and improve long-term profitability.
+</div>
+
+
+<!-- QUESTION 4 -->
+
+<h2>Q4. What are Tensors? Provide an in-depth explanation of tensors with simple examples using NumPy.</h2>
+
+<h3>4.1 What are Tensors?</h3>
+
+<p>
+A Tensor is a multidimensional numerical data structure used to
+represent and store data in the form of scalars, vectors, matrices,
+and higher-dimensional arrays.
+</p>
+
+<p>
+Tensors are fundamental mathematical structures used in Machine
+Learning, Deep Learning, Artificial Intelligence, Neural Networks,
+and scientific computing.
+</p>
+
+<p>
+In Python, NumPy provides the ndarray object to create and manipulate
+multidimensional arrays that represent tensors.
+</p>
+
+<h3>4.2 Types of Tensors</h3>
+
+<h4>A. 0D Tensor - Scalar</h4>
+
+<p>
+A scalar is a single numerical value and has zero dimensions.
+</p>
+
+<pre><code>import numpy as np
+
+A = np.array(10)
+
+print(A)
+print("Dimension:", A.ndim)
+print("Shape:", A.shape)
+print("Size:", A.size)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>10
+Dimension: 0
+Shape: ()
+Size: 1</code></pre>
+</div>
+
+<p><b>Explanation:</b></p>
+
+<ul>
+    <li>ndim = 0: No dimensions.</li>
+    <li>shape = (): No rows or columns.</li>
+    <li>size = 1: Contains one element.</li>
+</ul>
+
+<h4>B. 1D Tensor - Vector</h4>
+
+<p>
+A vector is a one-dimensional array containing multiple numerical values.
+</p>
+
+<pre><code>A = np.array([10, 20, 30, 40])
+
+print(A)
+print("Dimension:", A.ndim)
+print("Shape:", A.shape)
+print("Size:", A.size)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>[10 20 30 40]
+
+Dimension: 1
+Shape: (4,)
+Size: 4</code></pre>
+</div>
+
+<p><b>Explanation:</b></p>
+
+<ul>
+    <li>ndim = 1: One dimension.</li>
+    <li>shape = (4,): Four elements.</li>
+    <li>size = 4: Four total values.</li>
+</ul>
+
+<h4>C. 2D Tensor - Matrix</h4>
+
+<p>
+A matrix is a two-dimensional array organized into rows and columns.
+</p>
+
+<pre><code>A = np.array([
+    [10, 20, 30],
+    [40, 50, 60]
+])
+
+print(A)
+print("Dimension:", A.ndim)
+print("Shape:", A.shape)
+print("Size:", A.size)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>[[10 20 30]
+ [40 50 60]]
+
+Dimension: 2
+Shape: (2, 3)
+Size: 6</code></pre>
+</div>
+
+<p><b>Explanation:</b></p>
+
+<ul>
+    <li>ndim = 2: Two dimensions.</li>
+    <li>shape = (2, 3): Two rows and three columns.</li>
+    <li>size = 6: Six total elements.</li>
+</ul>
+
+<h4>D. 3D Tensor</h4>
+
+<p>
+A 3D tensor contains multiple two-dimensional matrices.
+</p>
+
+<pre><code>A = np.array([
+    [
+        [1, 2],
+        [3, 4]
+    ],
+    [
+        [5, 6],
+        [7, 8]
+    ]
+])
+
+print(A)
+print("Dimension:", A.ndim)
+print("Shape:", A.shape)
+print("Size:", A.size)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>[[[1 2]
+  [3 4]]
+
+ [[5 6]
+  [7 8]]]
+
+Dimension: 3
+Shape: (2, 2, 2)
+Size: 8</code></pre>
+</div>
+
+<p><b>Explanation:</b></p>
+
+<ul>
+    <li>First dimension: 2 matrices.</li>
+    <li>Second dimension: 2 rows per matrix.</li>
+    <li>Third dimension: 2 columns per matrix.</li>
+    <li>Total elements = 2 x 2 x 2 = 8.</li>
+</ul>
+
+<h3>4.3 Important Properties of Tensors</h3>
+
+<table>
+    <tr>
+        <th>Property</th>
+        <th>Meaning</th>
+        <th>NumPy</th>
+    </tr>
+    <tr>
+        <td>ndim</td>
+        <td>Number of dimensions</td>
+        <td>A.ndim</td>
+    </tr>
+    <tr>
+        <td>shape</td>
+        <td>Dimensions along each axis</td>
+        <td>A.shape</td>
+    </tr>
+    <tr>
+        <td>size</td>
+        <td>Total number of elements</td>
+        <td>A.size</td>
+    </tr>
+    <tr>
+        <td>dtype</td>
+        <td>Data type of elements</td>
+        <td>A.dtype</td>
+    </tr>
+    <tr>
+        <td>itemsize</td>
+        <td>Memory occupied by one element in bytes</td>
+        <td>A.itemsize</td>
+    </tr>
+</table>
+
+<h3>Example: Tensor Properties</h3>
+
+<pre><code>A = np.array([[10, 20], [30, 40]])
+
+print("Dimensions:", A.ndim)
+print("Shape:", A.shape)
+print("Size:", A.size)
+print("Data Type:", A.dtype)
+print("Item Size:", A.itemsize)</code></pre>
+
+<h3>4.4 Tensor Operations Using NumPy</h3>
+
+<p>Consider two matrices:</p>
+
+<pre><code>A = np.array([
+    [1, 2],
+    [3, 4]
+])
+
+B = np.array([
+    [5, 6],
+    [7, 8]
+])</code></pre>
+
+<h4>1. Addition</h4>
+
+<p>Adds corresponding elements.</p>
+
+<div class="formula">
+    A + B = [[6, 8], [10, 12]]
+</div>
+
+<pre><code>print(A + B)</code></pre>
+
+<h4>2. Subtraction</h4>
+
+<p>Subtracts corresponding elements.</p>
+
+<pre><code>print(A - B)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>[[-4 -4]
+ [-4 -4]]</code></pre>
+</div>
+
+<h4>3. Element-wise Multiplication</h4>
+
+<p>Multiplies corresponding elements.</p>
+
+<pre><code>print(A * B)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>[[ 5 12]
+ [21 32]]</code></pre>
+</div>
+
+<p>
+Mathematically, each element of A is multiplied by the
+corresponding element of B.
+</p>
+
+<h4>4. Matrix Multiplication (Dot Product)</h4>
+
+<p>
+Matrix multiplication follows the row-by-column multiplication rule.
+</p>
+
+<pre><code>print(A @ B)
+
+# Alternatively
+print(np.dot(A, B))</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>[[19 22]
+ [43 50]]</code></pre>
+</div>
+
+<div class="formula">
+    AB = [[19, 22], [43, 50]]
+</div>
+
+<h4>5. Transpose</h4>
+
+<p>
+Transpose converts rows into columns and columns into rows.
+</p>
+
+<pre><code>print(A.T)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>[[1 3]
+ [2 4]]</code></pre>
+</div>
+
+<h4>6. Mean</h4>
+
+<p>Mean calculates the average of all elements.</p>
+
+<div class="formula">
+    Mean = Sum of all values / Number of values
+</div>
+
+<pre><code>print(np.mean(A))</code></pre>
+
+<div class="output">
+    <b>Output: 2.5</b>
+</div>
+
+<h4>7. Standard Deviation</h4>
+
+<p>
+Standard deviation measures the spread of values around the mean.
+</p>
+
+<div class="formula">
+    σ = √[Σ(x - μ)² / N]
+</div>
+
+<pre><code>print(np.std(A))</code></pre>
+
+<div class="output">
+    <b>Output: 1.1180339887</b>
+</div>
+
+<h4>8. Reshape</h4>
+
+<p>
+Reshape changes the structure of an array without changing
+its total number of elements.
+</p>
+
+<pre><code>A = np.array([1, 2, 3, 4, 5, 6])
+
+B = A.reshape(2, 3)
+
+print(B)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>[[1 2 3]
+ [4 5 6]]</code></pre>
+</div>
+
+<p>
+Here, six elements are rearranged into two rows and three columns.
+</p>
+
+<h3>4.5 Applications of Tensors in Machine Learning</h3>
+
+<table>
+    <tr>
+        <th>Application</th>
+        <th>Tensor Usage</th>
+    </tr>
+    <tr>
+        <td>Image Processing</td>
+        <td>Images are represented as 3D arrays (Height x Width x Channels).</td>
+    </tr>
+    <tr>
+        <td>Deep Learning</td>
+        <td>Neural networks process multidimensional tensors.</td>
+    </tr>
+    <tr>
+        <td>Natural Language Processing</td>
+        <td>Text is converted into numerical vectors and tensors.</td>
+    </tr>
+    <tr>
+        <td>Computer Vision</td>
+        <td>Image and video data are represented using tensors.</td>
+    </tr>
+    <tr>
+        <td>Time Series</td>
+        <td>Sequential data can be represented using multidimensional arrays.</td>
+    </tr>
+</table>
+
+<h3>Example: Image Tensor</h3>
+
+<p>
+A coloured RGB image has three channels:
+Red, Green and Blue.
+</p>
+
+<ul>
+    <li>Height = 100 pixels</li>
+    <li>Width = 100 pixels</li>
+    <li>Channels = 3</li>
+</ul>
+
+<div class="formula">
+    Image Tensor Shape = (100, 100, 3)
+</div>
+
+<pre><code>image = np.zeros((100, 100, 3))
+
+print(image.shape)
+print(image.ndim)</code></pre>
+
+<div class="output">
+    <b>Output:</b>
+    <pre><code>(100, 100, 3)
+3</code></pre>
+</div>
+
+<h3>4.6 Difference Between Array, Matrix and Tensor</h3>
+
+<table>
+    <tr>
+        <th>Structure</th>
+        <th>Dimension</th>
+        <th>Example</th>
+    </tr>
+    <tr>
+        <td>Scalar</td>
+        <td>0D</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Vector</td>
+        <td>1D</td>
+        <td>[1, 2, 3]</td>
+    </tr>
+    <tr>
+        <td>Matrix</td>
+        <td>2D</td>
+        <td>[[1, 2], [3, 4]]</td>
+    </tr>
+    <tr>
+        <td>Tensor</td>
+        <td>General multidimensional structure</td>
+        <td>3D, 4D, etc.</td>
+    </tr>
+</table>
+
+<div class="conclusion">
+    <b>Final Conclusion:</b>
+    Tensors are essential mathematical structures for representing
+    multidimensional data. NumPy makes tensor creation, manipulation,
+    mathematical operations and statistical calculations easy.
+    They provide the foundation for handling numerical data in
+    Machine Learning and Deep Learning.
+</div>
+
+<div class="footer">
+    <b>PART A: FUNDAMENTALS</b><br>
+    Data Analysis | Data Science | Machine Learning | NumPy
+</div>
+
+</div>
+
+</body>
+</html>
